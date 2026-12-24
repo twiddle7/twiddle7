@@ -1,13 +1,17 @@
+
 # Devika E
 
+<p align="center">
+  <img src="assets/devika-banner.png" width="100%" alt="Devika E - Developer Profile Banner">
+</p>
 
-\<p align="center">
-&#x20; \<img src="assets/devika-banner.png" width="100%" alt="Devika E GitHub Profile Banner">
-\</p>
+<h3 align="center">
+  Information Technology Undergraduate | Developer | Problem Solver
+</h3>
 
-\<h3 align="center">Information Technology Undergraduate | Developer | Problem Solver\</h3>
-
-\<p align="center">   Software Development · Artificial Intelligence · Cloud Computing · Data Analytics \</p>
+<p align="center">
+  Software Development | Artificial Intelligence | Cloud Computing | Data Analytics
+</p>
 
 ---
 
@@ -19,91 +23,81 @@ I enjoy learning new technologies and building practical projects that solve rea
 
 I believe in continuous learning, improving my problem-solving skills, and turning ideas into working applications.
 
-## Tech Stack
+---
+
+## Technical Skills
 
 ### Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,cpp](https://skillicons.dev/icons?i=java,python,cpp)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,cpp" alt="Java, Python, C++">
+</p>
 
 ### Web Technologies
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js](https://skillicons.dev/icons?i=html,css,js)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS, JavaScript">
+</p>
 
 ### Frameworks and Databases
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=flask,mysql](https://skillicons.dev/icons?i=flask,mysql)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=flask,mysql" alt="Flask, MySQL">
+</p>
 
 ### Cloud and Developer Tools
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=aws,git,github,vscode,githubactions](https://skillicons.dev/icons?i=aws,git,github,vscode,githubactions)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,git,github,vscode,githubactions" alt="AWS, Git, GitHub, VS Code, GitHub Actions">
+</p>
 
-## Technical Foundations
+---
+
+## Areas of Interest
 
 - Data Structures and Algorithms
 - Object-Oriented Programming
 - Database Management Systems
-- Machine Learning
+- Artificial Intelligence and Machine Learning
 - Cloud Computing
-- Problem Solving
+- Full-Stack Development
+
+---
 
 ## Featured Projects
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>NDN Link</h3>
+      <p>A collaboration platform featuring simulated Named Data Networking, in-network caching, and file sharing.</p>
+      <p><strong>Technologies:</strong> React, FastAPI, Python</p>
+      <a href="https://github.com/twiddle7/NDN-Link">View Repository</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>VoteSphere</h3>
+      <p>A serverless real-time polling and voting application with live results and WebSocket updates.</p>
+      <p><strong>Technologies:</strong> AWS Lambda, API Gateway, DynamoDB, Python</p>
+      <a href="https://github.com/twiddle7/VoteSphere">View Repository</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>E-Mall Property Management</h3>
+      <p>A property management system for managing properties, tenants, leases, rent payments, and maintenance records.</p>
+      <p><strong>Technologies:</strong> Python, Flask, MySQL, HTML, CSS, JavaScript</p>
+      <a href="https://github.com/twiddle7/E-mall-property-management">View Repository</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Violence Detection</h3>
+      <p>A computer vision and machine learning project focused on identifying violent activities.</p>
+      <p><strong>Technologies:</strong> Update with the actual technologies used.</p>
+      <a href="ADD-YOUR-VIOLENCE-DETECTION-REPOSITORY-URL">View Repository</a>
+    </td>
+  </tr>
+</table>
 
-### NDN Link
-
-A collaboration platform featuring simulated Named Data Networking, in-network caching, and file sharing.
-
-**Technologies:** React, FastAPI, Python
-
-[View Repository](https://github.com/twiddle7/NDN-Link)
-
-\</td> \<td width="50%" valign="top">
-
-### VoteSphere
-
-A serverless real-time polling and voting application with live results and WebSocket updates.
-
-**Technologies:** AWS, Lambda, API Gateway, DynamoDB
-
-[View Repository](https://github.com/twiddle7/VoteSphere)
-
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
-
-### E-Mall Property Management
-
-A property management system for managing properties, tenants, leases, rent payments, and maintenance records.
-
-**Technologies:** Python, Flask, MySQL, HTML, CSS, JavaScript
-
-[View Repository](https://github.com/twiddle7/E-mall-property-management)
-
-\</td> \<td width="50%" valign="top">
-
-### Violence Detection
-
-A computer vision and machine learning project focused on identifying violent activities.
-
-**Technologies:** Add your actual project technologies.
-
-[View Repository](ADD-YOUR-VIOLENCE-DETECTION-REPOSITORY-URL)
-
-\</td>
-\</tr>
-\</table>
+---
 
 ## Currently Learning
 
@@ -112,12 +106,18 @@ A computer vision and machine learning project focused on identifying violent ac
 - Cloud Computing
 - Backend Development
 
+---
+
 ## Connect With Me
 
-[GitHub Profile](https://github.com/twiddle7)
+<p>
+  <a href="https://github.com/twiddle7">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>Code. Learn. Build. Grow.\</i>
-\</p>
+<p align="center">
+  <i>Code. Learn. Build. Grow.</i>
+</p>
