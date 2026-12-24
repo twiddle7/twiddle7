@@ -1,123 +1,116 @@
 
-# Devika E
+<div align="center">
 
-<p align="center">
-  <img src="assets/devika-banner.png" width="100%" alt="Devika E - Developer Profile Banner">
-</p>
+# DEVIKA E
 
-<h3 align="center">
-  Information Technology Undergraduate | Developer | Problem Solver
-</h3>
+### Information Technology Undergraduate
 
-<p align="center">
-  Software Development | Artificial Intelligence | Cloud Computing | Data Analytics
-</p>
+**Software Development | AWS Cloud | Database Management**
+
+[![GitHub](https://img.shields.io/badge/GitHub-7B2CBF?style=flat-square&logo=github&logoColor=white)](https://github.com/twiddle7)
+[![Java](https://img.shields.io/badge/Java-7B2CBF?style=flat-square&logo=openjdk&logoColor=white)](https://www.java.com/)
+[![C++](https://img.shields.io/badge/C++-7B2CBF?style=flat-square&logo=cplusplus&logoColor=white)](https://isocpp.org/)
+
+</div>
 
 ---
 
-## About Me
+## ▌ABOUT ME
 
 I am an Information Technology undergraduate at Loyola-ICAM College of Engineering and Technology, Chennai.
 
-I enjoy learning new technologies and building practical projects that solve real-world problems. My interests include software development, artificial intelligence, machine learning, cloud computing, and web technologies.
+I enjoy exploring technology, learning new concepts, and developing practical projects. My interests include software development, cloud computing, and database management.
 
-I believe in continuous learning, improving my problem-solving skills, and turning ideas into working applications.
+I believe in continuous learning and improving my technical and problem-solving skills.
 
 ---
 
-## Technical Skills
+## ▌TECHNICAL SKILLS
 
-### Programming Languages
+| Category | Technologies |
+|---|---|
+| Programming Languages | Java, C++ |
+| Database | MySQL |
+| Cloud Computing | AWS |
+| Development Tools | Visual Studio Code |
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,cpp" alt="Java, Python, C++">
-</p>
-
-### Web Technologies
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS, JavaScript">
-</p>
-
-### Frameworks and Databases
+### Technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=flask,mysql" alt="Flask, MySQL">
-</p>
-
-### Cloud and Developer Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,git,github,vscode,githubactions" alt="AWS, Git, GitHub, VS Code, GitHub Actions">
+  <img src="https://img.shields.io/badge/Java-7B2CBF?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-7B2CBF?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-7B2CBF?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-7B2CBF?style=for-the-badge&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-7B2CBF?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 </p>
 
 ---
 
-## Areas of Interest
+## ▌FEATURED PROJECTS
 
+### 01. NDN Link
+
+A collaboration platform featuring simulated Named Data Networking, in-network caching, and file sharing.
+
+**Focus:** Networking | Collaboration | Caching
+
+[VIEW PROJECT →](https://github.com/twiddle7/NDN-Link)
+
+---
+
+### 02. VoteSphere
+
+A serverless real-time polling and voting system with live results and WebSocket updates.
+
+**Technologies:** AWS Lambda, API Gateway, DynamoDB, S3
+
+[VIEW PROJECT →](https://github.com/twiddle7/VoteSphere)
+
+---
+
+### 03. E-Mall Property Management
+
+A property management system designed to manage properties, tenants, leases, rent payments, and maintenance records.
+
+**Technologies:** Python, Flask, MySQL, HTML, CSS, JavaScript
+
+[VIEW PROJECT →](https://github.com/twiddle7/E-mall-property-management)
+
+---
+
+### 04. Violence Detection
+
+A project focused on identifying violent activities using computer vision and machine learning.
+
+**Focus:** Computer Vision | Machine Learning
+
+[VIEW PROJECT →](ADD-YOUR-VIOLENCE-DETECTION-REPOSITORY-URL)
+
+---
+
+## ▌CURRENTLY LEARNING
+
+- Improving Java and C++ programming skills
 - Data Structures and Algorithms
-- Object-Oriented Programming
-- Database Management Systems
-- Artificial Intelligence and Machine Learning
 - Cloud Computing
-- Full-Stack Development
+- Database Management
 
 ---
 
-## Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>NDN Link</h3>
-      <p>A collaboration platform featuring simulated Named Data Networking, in-network caching, and file sharing.</p>
-      <p><strong>Technologies:</strong> React, FastAPI, Python</p>
-      <a href="https://github.com/twiddle7/NDN-Link">View Repository</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>VoteSphere</h3>
-      <p>A serverless real-time polling and voting application with live results and WebSocket updates.</p>
-      <p><strong>Technologies:</strong> AWS Lambda, API Gateway, DynamoDB, Python</p>
-      <a href="https://github.com/twiddle7/VoteSphere">View Repository</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>E-Mall Property Management</h3>
-      <p>A property management system for managing properties, tenants, leases, rent payments, and maintenance records.</p>
-      <p><strong>Technologies:</strong> Python, Flask, MySQL, HTML, CSS, JavaScript</p>
-      <a href="https://github.com/twiddle7/E-mall-property-management">View Repository</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Violence Detection</h3>
-      <p>A computer vision and machine learning project focused on identifying violent activities.</p>
-      <p><strong>Technologies:</strong> Update with the actual technologies used.</p>
-      <a href="ADD-YOUR-VIOLENCE-DETECTION-REPOSITORY-URL">View Repository</a>
-    </td>
-  </tr>
-</table>
-
----
-
-## Currently Learning
-
-- Java and Data Structures & Algorithms
-- Machine Learning
-- Cloud Computing
-- Backend Development
-
----
-
-## Connect With Me
+## ▌CONNECT
 
 <p>
   <a href="https://github.com/twiddle7">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+    <img src="https://img.shields.io/badge/GitHub-7B2CBF?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
 ---
 
-<p align="center">
-  <i>Code. Learn. Build. Grow.</i>
-</p>
+<div align="center">
+
+**LEARN  /  BUILD  /  IMPROVE**
+
+<sub>© 2026 Devika E</sub>
+
+</div>
